@@ -2,6 +2,8 @@
 
 A dashboard for spotting deteriorating services in daily usage data. Next.js hosts the React dashboard and its API on one server. SQLite stores the observations used for reliability calculations.
 
+[Open the live dashboard](https://safeai-dashboard-vert.vercel.app)
+
 ## Run locally
 
 Use Node.js 22.13 or later and npm. From a fresh clone, run:
